@@ -1,3 +1,8 @@
+# To-Do List
+# Developed by: Anuj Yadav
+# Language: Python
+# Storage: JSON File
+
 from todo import (
     load_tasks, save_tasks, add_task, remove_task, view_tasks,
     update_task, mark_task_done, mark_task_incomplete, set_task_priority
